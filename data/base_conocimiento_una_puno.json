@@ -1,0 +1,422 @@
+[
+  {
+    "doc_id": "ADM-01",
+    "categoria_id": 0,
+    "categoria": "Admisión y Modalidades",
+    "perfil": "Aspirante",
+    "titulo": "Requisitos de inscripción para el Examen General de Admisión UNA Puno",
+    "contenido": "Para postular al Examen General de Admisión de la Universidad Nacional del Altiplano Puno el aspirante debe presentar DNI vigente, certificado original de estudios secundarios completos (o constancia de logros de aprendizaje emitida por el MINEDU), fotografía digital reciente en fondo blanco y el comprobante de pago por derecho de inscripción según el TUPA vigente. La preinscripción se realiza en el portal oficial de la Dirección de Admisión (admision.unap.edu.pe) y la validación biométrica presencial en el campus universitario según el cronograma publicado.",
+    "fuente_oficial": "Reglamento General de Admisión – UNA Puno / Dirección de Admisión",
+    "oficina_derivacion": "Dirección de Admisión (Ciudad Universitaria – Puno, admision.unap.edu.pe)"
+  },
+  {
+    "doc_id": "ADM-02",
+    "categoria_id": 0,
+    "categoria": "Admisión y Modalidades",
+    "perfil": "Aspirante",
+    "titulo": "Modalidades de Examen Extraordinario de Admisión",
+    "contenido": "La UNA Puno contempla el ingreso por Examen Extraordinario en las siguientes modalidades: primeros puestos de educación secundaria (1.° y 2.° puesto), deportistas calificados acreditados por el IPD, personas con discapacidad (carné CONADIS), víctimas del terrorismo (PIR), traslado externo nacional o internacional, traslado interno y segunda profesión o graduados/titulados. Cada modalidad exige acreditar su condición con documentación oficial ante la Dirección de Admisión dentro de los plazos establecidos.",
+    "fuente_oficial": "Reglamento General de Admisión – Modalidades Extraordinarias UNA Puno",
+    "oficina_derivacion": "Dirección de Admisión – Área de Modalidades Extraordinarias"
+  },
+  {
+    "doc_id": "ADM-03",
+    "categoria_id": 0,
+    "categoria": "Admisión y Modalidades",
+    "perfil": "Aspirante",
+    "titulo": "Estructura del examen de admisión y áreas académicas",
+    "contenido": "El examen de admisión de la UNA Puno evalúa aptitud académica (razonamiento verbal y razonamiento matemático) y conocimientos distribuidos según tres áreas principales: Biomédicas, Ingenierías y Sociales. Cada escuela profesional asigna ponderaciones específicas a las materias del prospecto vigente (por ejemplo, mayor peso en matemática y física para Ingenierías). Las vacantes se cubren en estricto orden de mérito respetando el puntaje mínimo aprobado por Consejo Universitario.",
+    "fuente_oficial": "Prospecto de Admisión – Dirección de Admisión UNA Puno",
+    "oficina_derivacion": "Dirección de Admisión UNA Puno"
+  },
+  {
+    "doc_id": "ADM-04",
+    "categoria_id": 0,
+    "categoria": "Admisión y Modalidades",
+    "perfil": "Aspirante",
+    "titulo": "Publicación de resultados, vacantes y constancia de ingreso",
+    "contenido": "Los resultados oficiales del examen de admisión se publican el mismo día de la evaluación en el portal institucional de la Dirección de Admisión. Quienes alcanzan una vacante deben realizar el trámite de verificación de documentos originales y recabar su Constancia de Ingreso dentro del cronograma establecido; de no completar la acreditación en la fecha programada, la vacante queda sujeta a lo dispuesto en el reglamento.",
+    "fuente_oficial": "Reglamento General de Admisión – Acreditación de Ingresantes UNA Puno",
+    "oficina_derivacion": "Dirección de Admisión – Mesa de Acreditación de Ingresantes"
+  },
+  {
+    "doc_id": "ADM-05",
+    "categoria_id": 0,
+    "categoria": "Admisión y Modalidades",
+    "perfil": "Aspirante",
+    "titulo": "Traslado externo e interno hacia una escuela profesional",
+    "contenido": "Para solicitar traslado externo hacia la UNA Puno el postulante debe acreditar haber aprobado al menos cuatro periodos lectivos semestrales o dos anuales (o setenta y dos créditos) en la universidad de origen, presentando certificados de estudios originales, sílabos visados y constancia de no haber sido separado por medida disciplinaria. El traslado interno aplica para estudiantes regulares de la propia UNA Puno que cumplan con el mínimo de créditos aprobados y alcancen vacante en la evaluación extraordinaria.",
+    "fuente_oficial": "Ley Universitaria N.° 30220 / Reglamento de Admisión UNA Puno",
+    "oficina_derivacion": "Dirección de Admisión / Dirección de Escuela Profesional destino"
+  },
+  {
+    "doc_id": "ADM-06",
+    "categoria_id": 0,
+    "categoria": "Admisión y Modalidades",
+    "perfil": "Aspirante",
+    "titulo": "Normas del día del examen y objetos prohibidos",
+    "contenido": "El día del examen de admisión el postulante debe portar únicamente su DNI original, constancia de inscripción impresa, lápiz 2B, borrador y tajador dentro de los horarios de ingreso establecidos. Está estrictamente prohibido llevar teléfonos celulares, relojes inteligentes, audífonos, calculadoras, mochilas o cualquier dispositivo electrónico; su tenencia conlleva la anulación automática de la prueba y el retiro del postulante del recinto universitario.",
+    "fuente_oficial": "Directiva de Seguridad del Proceso de Admisión – UNA Puno",
+    "oficina_derivacion": "Comisión Central de Admisión (CCA – UNA Puno)"
+  },
+  {
+    "doc_id": "CEP-01",
+    "categoria_id": 1,
+    "categoria": "CEPRE-UNA y Carreras",
+    "perfil": "Aspirante",
+    "titulo": "Ingreso directo mediante el Centro Preuniversitario (CEPRE-UNA)",
+    "contenido": "El Centro Preuniversitario de la UNA Puno (CEPRE-UNA) prepara a los aspirantes en ciclos regulares e intensivos y ofrece vacantes de ingreso directo en todas las escuelas profesionales. El ingreso directo se obtiene por estricto orden de mérito según el promedio ponderado de las evaluaciones parciales y simulacros oficiales rendidos durante el ciclo, cumpliendo el porcentaje mínimo de asistencia exigido.",
+    "fuente_oficial": "Reglamento del Centro Preuniversitario – CEPRE-UNA Puno",
+    "oficina_derivacion": "Dirección del CEPRE-UNA (Puno / sedes autorizadas)"
+  },
+  {
+    "doc_id": "CEP-02",
+    "categoria_id": 1,
+    "categoria": "CEPRE-UNA y Carreras",
+    "perfil": "Aspirante",
+    "titulo": "Inscripción, sedes y modalidades de estudio en CEPRE-UNA",
+    "contenido": "La inscripción al CEPRE-UNA se efectúa en línea mediante su plataforma oficial adjuntando copia de DNI, comprobante de pago en las entidades financieras autorizadas y datos del área académica elegida (Ingenierías, Biomédicas o Sociales). El CEPRE-UNA suele habilitar grupos en modalidad presencial (sede Puno y filiales regionales como Juliaca) y modalidad virtual según la programación de cada ciclo.",
+    "fuente_oficial": "Guía del Postulante CEPRE-UNA – UNA Puno",
+    "oficina_derivacion": "Secretaría Académica del CEPRE-UNA"
+  },
+  {
+    "doc_id": "CEP-03",
+    "categoria_id": 1,
+    "categoria": "CEPRE-UNA y Carreras",
+    "perfil": "Aspirante",
+    "titulo": "Oferta académica y facultades de la UNA Puno",
+    "contenido": "La Universidad Nacional del Altiplano Puno ofrece más de treinta escuelas profesionales organizadas en facultades de las áreas de Ingenierías (Sistemas, Civil, Minas, Estadística, Mecánica Eléctrica, Electrónica, Química, Agroindustrial, entre otras), Biomédicas (Medicina Humana, Enfermería, Odontología, Nutrición, Biología, Veterinaria) y Sociales (Derecho, Contabilidad, Administración, Economía, Educación, Sociología, Turismo, Comunicación, Trabajo Social). Todos los programas tienen licenciamiento institucional SUNEDU.",
+    "fuente_oficial": "Catálogo de Oferta Académica – Vicerrectorado Académico UNA Puno",
+    "oficina_derivacion": "Oficina de Imagen Institucional / Vicerrectorado Académico"
+  },
+  {
+    "doc_id": "CEP-04",
+    "categoria_id": 1,
+    "categoria": "CEPRE-UNA y Carreras",
+    "perfil": "Aspirante",
+    "titulo": "Escuela Profesional de Ingeniería de Sistemas (EPIS – FIMEES)",
+    "contenido": "La Escuela Profesional de Ingeniería de Sistemas pertenece a la Facultad de Ingeniería Mecánica Eléctrica, Electrónica y Sistemas (FIMEES). Tiene una duración de diez semestres académicos (5 años) y forma profesionales en ingeniería de software, inteligencia artificial, ciencia de datos, redes, seguridad informática y gestión de tecnologías de información. Otorga el grado académico de Bachiller en Ingeniería de Sistemas y el título profesional de Ingeniero de Sistemas.",
+    "fuente_oficial": "Currículo de Estudios vigente – EPIS / FIMEES UNA Puno",
+    "oficina_derivacion": "Dirección de Escuela Profesional de Ingeniería de Sistemas (EPIS)"
+  },
+  {
+    "doc_id": "CEP-05",
+    "categoria_id": 1,
+    "categoria": "CEPRE-UNA y Carreras",
+    "perfil": "Aspirante",
+    "titulo": "Diferencia entre postular por CEPRE-UNA y Examen General",
+    "contenido": "La diferencia principal radica en el mecanismo de evaluación: en el Examen General el postulante rinde una única prueba presencial de conocimientos y aptitud, mientras que en el CEPRE-UNA el estudiante recibe clases académicas durante el ciclo y compite por vacantes reservadas acumulando puntaje en exámenes parciales. Quien no logra vacante directa por CEPRE-UNA mantiene su derecho a inscribirse en el Examen General.",
+    "fuente_oficial": "Reglamento de Admisión y Reglamento CEPRE-UNA",
+    "oficina_derivacion": "CEPRE-UNA / Dirección de Admisión"
+  },
+  {
+    "doc_id": "CEP-06",
+    "categoria_id": 1,
+    "categoria": "CEPRE-UNA y Carreras",
+    "perfil": "Aspirante",
+    "titulo": "Requisitos de idioma extranjero y cómputo en las carreras",
+    "contenido": "Durante la formación de pregrado en la UNA Puno, conforme a la Ley Universitaria N.° 30220, el estudiante debe acreditar el dominio de un idioma extranjero (preferentemente inglés) o lengua nativa (quechua o aymara) a nivel básico o intermedio según el plan de estudios, además de competencias digitales. El Centro de Idiomas (CIUNA) y los centros de cómputo institucionales brindan formación y exámenes de suficiencia reconocidos.",
+    "fuente_oficial": "Reglamento Académico de Pregrado / Centro de Idiomas (CIUNA)",
+    "oficina_derivacion": "Centro de Idiomas de la UNA Puno (CIUNA)"
+  },
+  {
+    "doc_id": "MAT-01",
+    "categoria_id": 2,
+    "categoria": "Matrícula y Gestión Académica",
+    "perfil": "Estudiante",
+    "titulo": "Proceso de matrícula regular y matrícula extemporánea",
+    "contenido": "La matrícula de estudiantes regulares en la UNA Puno se realiza cada semestre a través del Sistema Integrado de Gestión Académica (SIGA / plataforma académica institucional) respetando el cronograma publicado por la Dirección de Gestión Académica. Requiere no tener deudas ni bloqueos administrativos y realizar el pago por concepto de matrícula (o gratuidad aplicable a estudiantes invictos según normativa). Quienes no se matriculen en el periodo regular pueden acceder a matrícula extemporánea con recargo.",
+    "fuente_oficial": "Reglamento Académico de Pregrado – UNA Puno",
+    "oficina_derivacion": "Dirección de Gestión Académica (DGA) / Coordinación Académica de Escuela"
+  },
+  {
+    "doc_id": "MAT-02",
+    "categoria_id": 2,
+    "categoria": "Matrícula y Gestión Académica",
+    "perfil": "Estudiante",
+    "titulo": "Límite de créditos por semestre y matrícula condicionada",
+    "contenido": "Un estudiante regular se matricula normalmente hasta en 22 créditos por semestre (y un mínimo de 12 créditos para mantener la condición de estudiante regular). Los alumnos con promedio ponderado sobresaliente pueden solicitar ampliación de créditos ante su Dirección de Escuela. Por el contrario, desaprobar una misma asignatura por tercera vez activa la matrícula condicionada conforme al artículo 102 de la Ley Universitaria, pudiendo cursar solo dicha materia o bajo las restricciones vigentes.",
+    "fuente_oficial": "Reglamento Académico de Pregrado / Ley Universitaria N.° 30220 Art. 102",
+    "oficina_derivacion": "Dirección de Escuela Profesional / Coordinación Académica"
+  },
+  {
+    "doc_id": "MAT-03",
+    "categoria_id": 2,
+    "categoria": "Matrícula y Gestión Académica",
+    "perfil": "Estudiante",
+    "titulo": "Sistema de evaluación, escala vigesimal y asistencia mínima",
+    "contenido": "La evaluación del aprendizaje en la UNA Puno emplea la escala vigesimal de 0 a 20 puntos, siendo once (11) la nota mínima aprobatoria; la fracción igual o mayor a 0.5 favorece al estudiante solo en el promedio final. La asistencia a clases teóricas y prácticas es obligatoria: superar el 30 % de inasistencias injustificadas inhabilita al estudiante en la asignatura (condición de inhabilitado por inasistencia).",
+    "fuente_oficial": "Reglamento de Evaluación del Aprendizaje – UNA Puno",
+    "oficina_derivacion": "Dirección de Escuela Profesional / Vicerrectorado Académico"
+  },
+  {
+    "doc_id": "MAT-04",
+    "categoria_id": 2,
+    "categoria": "Matrícula y Gestión Académica",
+    "perfil": "Estudiante",
+    "titulo": "Reserva de matrícula y reincorporación de estudios",
+    "contenido": "El estudiante que por motivos de salud, trabajo o fuerza mayor no pueda continuar sus estudios puede solicitar Reserva de Matrícula mediante solicitud dirigida a su Dirección de Escuela o Decanato dentro del plazo fijado en el calendario académico. La reserva puede otorgarse hasta por un máximo de tres (3) años consecutivos o alternos. Para retornar, el alumno solicita reincorporación antes del inicio del semestre.",
+    "fuente_oficial": "Reglamento Académico de Pregrado – Reserva y Reincorporación UNA Puno",
+    "oficina_derivacion": "Dirección de Escuela Profesional / Mesa de Partes de Facultad"
+  },
+  {
+    "doc_id": "MAT-05",
+    "categoria_id": 2,
+    "categoria": "Matrícula y Gestión Académica",
+    "perfil": "Estudiante",
+    "titulo": "Retiro de cursos, rectificación de matrícula y cursos dirigidos",
+    "contenido": "Durante las primeras semanas del semestre se habilita el periodo de rectificación de matrícula para agregar o retirar asignaturas según disponibilidad de cupos y prerrequisitos. El retiro de curso fuera de plazo requiere justificación documentada aprobada por la escuela. Los cursos dirigidos o de nivelación (ciclo de verano) se autorizan excepcionalmente para estudiantes egresantes o casos previstos en el reglamento.",
+    "fuente_oficial": "Directiva de Matrícula y Rectificación – DGA UNA Puno",
+    "oficina_derivacion": "Coordinación Académica de Escuela Profesional"
+  },
+  {
+    "doc_id": "MAT-06",
+    "categoria_id": 2,
+    "categoria": "Matrícula y Gestión Académica",
+    "perfil": "Estudiante",
+    "titulo": "Convalidación de asignaturas y cambio de plan curricular",
+    "contenido": "La convalidación procede para estudiantes ingresantes por traslado externo, traslado interno, segunda profesión o adecuación por cambio de currículo. Se requiere presentar certificados de estudios oficiales y sílabos sellados de los cursos aprobados cuya similitud de contenidos sea al menos del 75 % respecto al plan vigente, siendo evaluados por la Comisión de Convalidaciones de la escuela profesional.",
+    "fuente_oficial": "Reglamento de Convalidación de Estudios – UNA Puno",
+    "oficina_derivacion": "Comisión de Convalidaciones de la Escuela Profesional"
+  },
+  {
+    "doc_id": "TRA-01",
+    "categoria_id": 3,
+    "categoria": "Trámites, Prácticas y Grados",
+    "perfil": "Estudiante",
+    "titulo": "Prácticas Preprofesionales en la Escuela Profesional (EPIS / FIMEES)",
+    "contenido": "Las prácticas preprofesionales son requisito curricular obligatorio a partir de los ciclos superiores (generalmente desde el VII u VIII ciclo, con créditos mínimos aprobados). El estudiante solicita una Carta de Presentación ante la Dirección de Escuela, registra su plan de prácticas con un docente asesor y al culminar las horas reglamentarias presenta su Informe Final de Prácticas y constancia de la entidad receptora para su aprobación y calificación.",
+    "fuente_oficial": "Reglamento de Prácticas Preprofesionales – FIMEES / EPIS UNA Puno",
+    "oficina_derivacion": "Comisión de Prácticas Preprofesionales de la Escuela (EPIS)"
+  },
+  {
+    "doc_id": "TRA-02",
+    "categoria_id": 3,
+    "categoria": "Trámites, Prácticas y Grados",
+    "perfil": "Estudiante",
+    "titulo": "Requisitos para obtener el Grado Académico de Bachiller",
+    "contenido": "Para tramitar el Grado Académico de Bachiller en la UNA Puno se requiere haber aprobado la totalidad de créditos del plan curricular, contar con constancia de egresado, acreditar el conocimiento de idioma extranjero o lengua nativa (CIUNA), no registrar adeudos con biblioteca, laboratorios ni bienestar universitario, presentar constancia de prácticas preprofesionales, fotografías tamaño pasaporte, comprobante de pago TUPA y cumplir las disposiciones vigentes sobre trabajo de investigación o bachillerato.",
+    "fuente_oficial": "Reglamento de Grados y Títulos – UNA Puno / Ley N.° 31971",
+    "oficina_derivacion": "Oficina de Grados y Títulos de Facultad / Secretaría General"
+  },
+  {
+    "doc_id": "TRA-03",
+    "categoria_id": 3,
+    "categoria": "Trámites, Prácticas y Grados",
+    "perfil": "Estudiante",
+    "titulo": "Modalidades de Titulación Profesional (Tesis y Suficiencia Profesional)",
+    "contenido": "El Título Profesional en la UNA Puno exige contar previamente con el grado de Bachiller registrado en SUNEDU y aprobar una de las modalidades establecidas: (1) elaboración y sustentación pública de una Tesis (individual o en pares según normativa de facultad) o (2) Trabajo de Suficiencia Profesional para egresados que acrediten experiencia laboral calificada en su especialidad. Todo borrador pasa por control de similitud antiplagio (Turnitin) antes de dictaminarse la fecha de sustentación.",
+    "fuente_oficial": "Reglamento General de Grados y Títulos – UNA Puno",
+    "oficina_derivacion": "Unidad de Investigación y Grados y Títulos de la Facultad"
+  },
+  {
+    "doc_id": "TRA-04",
+    "categoria_id": 3,
+    "categoria": "Trámites, Prácticas y Grados",
+    "perfil": "Estudiante",
+    "titulo": "Constancias académicas, récord de notas y tercio/quinto superior",
+    "contenido": "Los estudiantes pueden solicitar constancia de estudios, constancia de matrícula, certificado oficial de estudios, récord académico y constancia de pertenecer al tercio o quinto superior. El trámite se inicia con el pago de la tasa del TUPA en el banco o caja autorizada y la presentación del Formulario Único de Trámite (FUT) por Mesa de Partes presencial o virtual de la facultad u Oficina de Registro Académico.",
+    "fuente_oficial": "TUPA vigente y Guía de Trámites Documentarios – UNA Puno",
+    "oficina_derivacion": "Oficina de Registro y Archivo Académico / Mesa de Partes Virtual"
+  },
+  {
+    "doc_id": "TRA-05",
+    "categoria_id": 3,
+    "categoria": "Trámites, Prácticas y Grados",
+    "perfil": "Estudiante",
+    "titulo": "Uso del Formulario Único de Trámite (FUT) y Mesa de Partes",
+    "contenido": "Toda petición administrativa o académica formal en la UNA Puno (reclamos de notas, constancias, reservas, cartas de presentación, expedientes de grados) se canaliza mediante el Formulario Único de Trámite (FUT), consignando nombres completos, código de estudiante, escuela profesional, sumilla clara y documentos adjuntos en PDF o físico. El expediente recibe un número de registro para su seguimiento.",
+    "fuente_oficial": "Manual de Procedimientos Administrativos (MAPRO) – Trámite Documentario UNA Puno",
+    "oficina_derivacion": "Oficina de Trámite Documentario / Mesa de Partes de Facultad"
+  },
+  {
+    "doc_id": "TRA-06",
+    "categoria_id": 3,
+    "categoria": "Trámites, Prácticas y Grados",
+    "perfil": "Estudiante",
+    "titulo": "Constancia de no adeudo (biblioteca, laboratorios y bienestar)",
+    "contenido": "Para gestionar el grado de bachiller, título profesional o traslado definitivo es obligatorio presentar la Constancia de No Adeudo, que certifica que el estudiante no tiene libros pendientes en la Biblioteca Central o especializada, equipos prestados en laboratorios ni obligaciones pendientes en la Oficina de Bienestar Universitario o caja institucional.",
+    "fuente_oficial": "Directiva de Expedientes de Grados y Títulos – Secretaría General UNA Puno",
+    "oficina_derivacion": "Biblioteca Central / Laboratorios de Facultad / OBU"
+  },
+  {
+    "doc_id": "BIE-01",
+    "categoria_id": 4,
+    "categoria": "Bienestar Universitario y Becas",
+    "perfil": "Estudiante",
+    "titulo": "Comedor Universitario: requisitos y evaluación socioeconómica",
+    "contenido": "El Comedor Universitario de la UNA Puno brinda alimentación subvencionada (desayuno, almuerzo y cena) a estudiantes regulares de escasos recursos económicos y buen rendimiento académico. Para acceder se debe postular en la convocatoria semestral de la Oficina de Bienestar Universitario (OBU), presentando ficha socioeconómica, clasificación SISFOH, constancia de matrícula y récord de notas para la evaluación por trabajadoras sociales.",
+    "fuente_oficial": "Reglamento del Comedor Universitario – Oficina de Bienestar Universitario (OBU)",
+    "oficina_derivacion": "Oficina de Bienestar Universitario (OBU) – Servicio Social"
+  },
+  {
+    "doc_id": "BIE-02",
+    "categoria_id": 4,
+    "categoria": "Bienestar Universitario y Becas",
+    "perfil": "Estudiante",
+    "titulo": "Residencia Universitaria (Vivienda Estudiantil)",
+    "contenido": "La Residencia Universitaria está dirigida a estudiantes regulares provenientes de provincias o zonas alejadas de la ciudad de Puno que demuestren situación de vulnerabilidad socioeconómica y rendimiento académico satisfactorio. La selección incluye evaluación documentaria, entrevista social y verificación de matrícula vigente. Los residentes deben cumplir las normas de convivencia del internado.",
+    "fuente_oficial": "Reglamento de Residencia Estudiantil – OBU UNA Puno",
+    "oficina_derivacion": "Oficina de Bienestar Universitario (OBU) – Área de Vivienda"
+  },
+  {
+    "doc_id": "BIE-03",
+    "categoria_id": 4,
+    "categoria": "Bienestar Universitario y Becas",
+    "perfil": "Estudiante",
+    "titulo": "Servicio médico, odontológico y atención psicológica (OBU)",
+    "contenido": "Todos los estudiantes matriculados en la UNA Puno tienen acceso gratuito a atención primaria en salud, medicina general, odontología, enfermería, tópico de emergencias y consejería psicológica en el Centro Médico Universitario de la OBU. Para la atención basta presentar el DNI o carné universitario vigente y solicitar cita en admisión del centro médico dentro del campus.",
+    "fuente_oficial": "Guía de Servicios de Salud Universitaria – OBU UNA Puno",
+    "oficina_derivacion": "Centro Médico y Servicio Psicopedagógico – OBU UNA Puno"
+  },
+  {
+    "doc_id": "BIE-04",
+    "categoria_id": 4,
+    "categoria": "Bienestar Universitario y Becas",
+    "perfil": "Estudiante",
+    "titulo": "Becas PRONABEC (Beca 18, Beca Permanencia) y apoyo institucional",
+    "contenido": "La UNA Puno es institución elegible para los programas de PRONABEC, entre ellos Beca 18 (para ingresantes) y Beca Permanencia (para estudiantes regulares de universidades públicas con alto rendimiento académico y condición de pobreza o pobreza extrema). La OBU y las direcciones de escuela emiten las constancias de matrícula y rendimiento requeridas para postular o renovar la beca cada semestre.",
+    "fuente_oficial": "Bases PRONABEC / Oficina de Bienestar Universitario UNA Puno",
+    "oficina_derivacion": "OBU – Coordinación de Becas y Apoyo Socioeconómico"
+  },
+  {
+    "doc_id": "BIE-05",
+    "categoria_id": 4,
+    "categoria": "Bienestar Universitario y Becas",
+    "perfil": "Estudiante",
+    "titulo": "Trámite y vigencia del Carné Universitario SUNEDU",
+    "contenido": "El Carné Universitario oficial es emitido por SUNEDU a través de la universidad y otorga el derecho al medio pasaje en transporte público y descuentos culturales. El estudiante matriculado realiza el pago por derecho de emisión en las fechas convocadas por la Dirección de Gestión Académica, verifica su foto en el sistema y recoge el carné en su escuela profesional o en la oficina designada.",
+    "fuente_oficial": "Directiva de Emisión del Carné Universitario – DGA / SUNEDU",
+    "oficina_derivacion": "Dirección de Gestión Académica / Coordinación de Escuela"
+  },
+  {
+    "doc_id": "BIE-06",
+    "categoria_id": 4,
+    "categoria": "Bienestar Universitario y Becas",
+    "perfil": "Estudiante",
+    "titulo": "Actividades deportivas, culturales y seguro universitario",
+    "contenido": "La Oficina de Bienestar Universitario promueve talleres deportivos (fútbol, vóley, básquet, atletismo, ajedrez) y elencos culturales (danzas altiplánicas, tuna universitaria, música y teatro). Los estudiantes que integran selecciones oficiales pueden gestionar permisos académicos por representación institucional y orientación sobre afiliación al SIS o cobertura de salud vigente.",
+    "fuente_oficial": "Reglamento de Deporte y Cultura – OBU UNA Puno",
+    "oficina_derivacion": "OBU – Área de Deporte, Recreación y Cultura"
+  },
+  {
+    "doc_id": "DOC-01",
+    "categoria_id": 5,
+    "categoria": "Normativa y Gestión Docente",
+    "perfil": "Docente",
+    "titulo": "Distribución de carga académica lectiva y no lectiva docente",
+    "contenido": "Antes del inicio de cada semestre académico, los departamentos académicos aprueban la distribución de carga académica lectiva (dictado de clases teóricas y prácticas) y no lectiva (preparación de clases, investigación, tutoría, asesoría de tesis y gestión universitaria) según la categoría y dedicación del docente (Dedicación Exclusiva, Tiempo Completo o Tiempo Parcial), conforme al Estatuto Universitario.",
+    "fuente_oficial": "Estatuto Universitario y Reglamento de Carga Académica – UNA Puno",
+    "oficina_derivacion": "Dirección de Departamento Académico / Vicerrectorado Académico (VRAC)"
+  },
+  {
+    "doc_id": "DOC-02",
+    "categoria_id": 5,
+    "categoria": "Normativa y Gestión Docente",
+    "perfil": "Docente",
+    "titulo": "Elaboración, visación y publicación de sílabos por competencias",
+    "contenido": "Todo docente ordinario o contratado debe elaborar y subir el sílabo de sus asignaturas en el formato institucional por competencias al aula virtual y al sistema académico antes de la primera semana de clases. El sílabo incluye logros de aprendizaje, programación semanal por unidades, criterios de evaluación, rúbricas y referencias bibliográficas actualizadas, y es revisado por el Departamento Académico y la Escuela.",
+    "fuente_oficial": "Directiva de Planificación Curricular y Sílabos – VRAC UNA Puno",
+    "oficina_derivacion": "Dirección de Departamento Académico / Dirección de Escuela Profesional"
+  },
+  {
+    "doc_id": "DOC-03",
+    "categoria_id": 5,
+    "categoria": "Normativa y Gestión Docente",
+    "perfil": "Docente",
+    "titulo": "Registro de notas, cierre de actas y rectificación de calificaciones",
+    "contenido": "Los docentes registran las evaluaciones parciales y el promedio final en el Sistema Académico dentro de las fechas establecidas en el calendario universitario, imprimiendo y firmando las actas promocionales para su entrega a la Dirección de Escuela. Una vez cerradas las actas, cualquier rectificación por error material requiere solicitud fundamentada del docente y resolución aprobatoria del Decanato o Consejo de Facultad.",
+    "fuente_oficial": "Reglamento de Evaluación y Actas Académicas – DGA / VRAC UNA Puno",
+    "oficina_derivacion": "Dirección de Escuela Profesional / Oficina de Registro Académico"
+  },
+  {
+    "doc_id": "DOC-04",
+    "categoria_id": 5,
+    "categoria": "Normativa y Gestión Docente",
+    "perfil": "Docente",
+    "titulo": "Ratificación, promoción docente y año sabático",
+    "contenido": "Los docentes ordinarios (Auxiliar, Asociado y Principal) se someten periódicamente a procesos de ratificación y pueden postular a promoción docente evaluando grados académicos (maestría o doctorado), producción científica, desempeño lectivo y participación institucional, según la Ley Universitaria N.° 30220 y el reglamento interno. Los docentes principales y asociados con antigüedad reglamentaria pueden solicitar año sabático con fines de investigación o publicación.",
+    "fuente_oficial": "Reglamento de Ingreso, Ratificación y Promoción Docente – UNA Puno",
+    "oficina_derivacion": "Vicerrectorado Académico / Unidad de Recursos Humanos – Escalafón Docente"
+  },
+  {
+    "doc_id": "DOC-05",
+    "categoria_id": 5,
+    "categoria": "Normativa y Gestión Docente",
+    "perfil": "Docente",
+    "titulo": "Licencias, permisos, comisiones de servicio y capacitación docente",
+    "contenido": "Los docentes pueden gestionar licencias con o sin goce de haber (por salud, capacitación de posgrado, estudios doctorales o motivos particulares) y comisiones de servicio para congresos o eventos académicos. La solicitud se presenta con anticipación al Departamento Académico adjuntando el plan de recuperación de clases o propuesta de reemplazo para no perjudicar el avance silábico.",
+    "fuente_oficial": "Reglamento de Control de Asistencia y Licencias Docentes – UNA Puno",
+    "oficina_derivacion": "Unidad de Recursos Humanos / Decanato de Facultad"
+  },
+  {
+    "doc_id": "DOC-06",
+    "categoria_id": 5,
+    "categoria": "Normativa y Gestión Docente",
+    "perfil": "Docente",
+    "titulo": "Programa de Tutoría Universitaria y acompañamiento estudiantil",
+    "contenido": "La tutoría universitaria forma parte de la carga no lectiva del docente. Cada docente tutor recibe un grupo asignado de estudiantes para realizar seguimiento del rendimiento académico, identificar casos de riesgo de deserción o matrícula condicionada, orientar sobre hábitos de estudio y derivar casos socioemocionales al servicio psicopedagógico de la OBU, presentando su informe semestral de tutoría.",
+    "fuente_oficial": "Reglamento del Sistema de Tutoría Universitaria – VRAC UNA Puno",
+    "oficina_derivacion": "Coordinación de Tutoría de Facultad / Dirección de Tutoría UNA Puno"
+  },
+  {
+    "doc_id": "INV-01",
+    "categoria_id": 6,
+    "categoria": "Investigación y Repositorio",
+    "perfil": "Docente",
+    "titulo": "Convocatorias de proyectos de investigación y fondos concursables (VRI)",
+    "contenido": "El Vicerrectorado de Investigación (VRI) convoca periódicamente concursos de proyectos de investigación científica, tecnológica y de innovación financiados con recursos ordinarios, canon minero o fondos especiales (FEDU). Los docentes ordinarios y contratados habilitados presentan su proyecto en la plataforma del VRI alineado a las líneas de investigación institucionales, indicando equipo investigador, cronograma, presupuesto y entregables (artículos indizados o prototipos).",
+    "fuente_oficial": "Reglamento de Proyectos de Investigación – Vicerrectorado de Investigación (VRI)",
+    "oficina_derivacion": "Vicerrectorado de Investigación (VRI) – Dirección de Gestión de la Investigación"
+  },
+  {
+    "doc_id": "INV-02",
+    "categoria_id": 6,
+    "categoria": "Investigación y Repositorio",
+    "perfil": "Docente",
+    "titulo": "Semilleros de investigación e integración de estudiantes tesistas",
+    "contenido": "La UNA Puno promueve los semilleros y círculos de investigación dirigidos por un docente asesor con participación de estudiantes de pregrado. Los semilleros registrados ante la Unidad de Investigación de la facultad y el VRI pueden acceder a capacitación metodológica, apoyo para ponencias en congresos y financiamiento de pequeños proyectos formativos vinculados a tesis.",
+    "fuente_oficial": "Directiva de Semilleros de Investigación – VRI UNA Puno",
+    "oficina_derivacion": "Unidad de Investigación de Facultad / Dirección de Innovación y Transferencia"
+  },
+  {
+    "doc_id": "INV-03",
+    "categoria_id": 6,
+    "categoria": "Investigación y Repositorio",
+    "perfil": "Docente",
+    "titulo": "Publicación científica, revistas indizadas y registro RENACYT / CTI Vitae",
+    "contenido": "Los docentes investigadores deben mantener actualizado su perfil en CTI Vitae (CONCYTEC), ORCID y Google Scholar consignando correctamente la filiación institucional 'Universidad Nacional del Altiplano'. El VRI reconoce y promueve la publicación de artículos originales en revistas indizadas en Scopus, Web of Science y SciELO, así como en las revistas científicas editadas por la propia universidad, facilitando la calificación e incorporación al registro nacional RENACYT.",
+    "fuente_oficial": "Política de Filiación Institucional y Publicaciones – VRI UNA Puno",
+    "oficina_derivacion": "VRI – Dirección de Producción Intelectual y Editorial Universitaria"
+  },
+  {
+    "doc_id": "INV-04",
+    "categoria_id": 6,
+    "categoria": "Investigación y Repositorio",
+    "perfil": "Docente",
+    "titulo": "Depósito en el Repositorio Institucional y control antiplagio (Turnitin)",
+    "contenido": "Toda tesis de pregrado y posgrado, trabajo de investigación y producción científica financiada por la UNA Puno debe someterse a verificación de originalidad mediante software antiplagio institucional (Turnitin), respetando el porcentaje máximo de similitud permitido por el reglamento vigente. Tras la aprobación y sustentación, el documento final con hoja de autorización se deposita en el Repositorio Institucional Digital (repositorio.unap.edu.pe) articulado con ALICIA – CONCYTEC.",
+    "fuente_oficial": "Reglamento del Repositorio Institucional y Código de Ética en Investigación – VRI",
+    "oficina_derivacion": "Dirección del Repositorio Institucional – VRI UNA Puno"
+  },
+  {
+    "doc_id": "INV-05",
+    "categoria_id": 6,
+    "categoria": "Investigación y Repositorio",
+    "perfil": "Docente",
+    "titulo": "Designación de asesor y miembros de jurado de tesis (Plataforma PILAR)",
+    "contenido": "En la UNA Puno la gestión de proyectos y borradores de tesis se realiza mediante la plataforma institucional de investigación (PILAR / sistema del VRI). El docente designado como director/asesor de tesis orienta el diseño metodológico y valida la originalidad del trabajo, mientras que el jurado dictaminador evalúa el proyecto y el borrador dentro de los plazos reglamentarios para emitir su dictamen y participar en la sustentación.",
+    "fuente_oficial": "Reglamento de Investigación Formativa y Plataforma PILAR – VRI UNA Puno",
+    "oficina_derivacion": "Coordinación de Investigación de Facultad / Soporte PILAR – VRI"
+  },
+  {
+    "doc_id": "INV-06",
+    "categoria_id": 6,
+    "categoria": "Investigación y Repositorio",
+    "perfil": "Docente",
+    "titulo": "Comité de Ética en Investigación y propiedad intelectual",
+    "contenido": "Los proyectos de investigación que involucren seres humanos, encuestas con datos personales sensibles, muestras biológicas o animales deben contar con el aval del Comité Institucional de Ética en Investigación y el consentimiento informado correspondiente. Asimismo, los desarrollos de software, patentes y obras académicas se rigen por el Reglamento de Propiedad Intelectual de la UNA Puno y las normas de INDECOPI.",
+    "fuente_oficial": "Código de Ética en la Investigación y Reglamento de Propiedad Intelectual – VRI",
+    "oficina_derivacion": "Comité de Ética en Investigación / Oficina de Transferencia Tecnológica – VRI"
+  }
+]

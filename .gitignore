@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Heavy fine-tuned Transformer weights (hosted on GitHub Releases v1.0.0)
+modelos/beto_una_puno/model.safetensors
+*.safetensors.part
+
+# Archives & local temp files
+*.rar
+*.zip
+*.7z
+*.tmp
+*.log
+.env
+
+# OS & IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

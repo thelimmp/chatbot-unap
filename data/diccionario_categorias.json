@@ -1,0 +1,30 @@
+{
+  "0": {
+    "nombre": "Admisión y Modalidades",
+    "perfil": "Aspirante"
+  },
+  "1": {
+    "nombre": "CEPRE-UNA y Carreras",
+    "perfil": "Aspirante"
+  },
+  "2": {
+    "nombre": "Matrícula y Gestión Académica",
+    "perfil": "Estudiante"
+  },
+  "3": {
+    "nombre": "Trámites, Prácticas y Grados",
+    "perfil": "Estudiante"
+  },
+  "4": {
+    "nombre": "Bienestar Universitario y Becas",
+    "perfil": "Estudiante"
+  },
+  "5": {
+    "nombre": "Normativa y Gestión Docente",
+    "perfil": "Docente"
+  },
+  "6": {
+    "nombre": "Investigación y Repositorio",
+    "perfil": "Docente"
+  }
+}

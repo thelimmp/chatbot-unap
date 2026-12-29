@@ -1,0 +1,1327 @@
+{
+  "cuda_info": {
+    "device": "cuda",
+    "cuda_disponible": "True",
+    "pytorch_version": "2.11.0+cu128",
+    "cuda_version": "12.8",
+    "gpu_nombre": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "vram_gb": "7.96 GB"
+  },
+  "corpus": {
+    "total_consultas": 1050,
+    "documentos_kb": 42,
+    "categorias": 7,
+    "train": 630,
+    "val": 210,
+    "test": 210,
+    "externo_en_dominio": 28,
+    "externo_fuera_dominio": 7,
+    "vocab_antes": 1267,
+    "vocab_despues": 883,
+    "reduccion_vocab_pct": 30.3
+  },
+  "modelos": {
+    "tfidf_mlp": {
+      "nombre": "TF-IDF + MLP (Unidad 1)",
+      "val_accuracy": 0.6524,
+      "val_f1_macro": 0.6458,
+      "test_accuracy": 0.6333,
+      "test_precision_macro": 0.753,
+      "test_recall_macro": 0.6333,
+      "test_f1_macro": 0.6202,
+      "test_f1_weighted": 0.6202,
+      "cv_f1_folds": [
+        0.5076,
+        0.5963,
+        0.8342,
+        0.7343,
+        0.8309
+      ],
+      "cv_f1_mean": 0.7007,
+      "cv_f1_std": 0.1297,
+      "externo_accuracy": 0.7857,
+      "externo_f1_macro": 0.7925,
+      "tiempo_entrenamiento_s": 0.52,
+      "vocab_tfidf": 1587
+    },
+    "cnn_bilstm": {
+      "nombre": "CNN-BiLSTM + Atención (Unidad 2)",
+      "val_accuracy": 0.7667,
+      "val_f1_macro": 0.7702,
+      "test_accuracy": 0.7333,
+      "test_precision_macro": 0.8063,
+      "test_recall_macro": 0.7333,
+      "test_f1_macro": 0.7509,
+      "test_f1_weighted": 0.7509,
+      "cv_f1_folds": [
+        0.6911,
+        0.7583,
+        0.8432,
+        0.8452,
+        0.7557
+      ],
+      "cv_f1_mean": 0.7787,
+      "cv_f1_std": 0.0587,
+      "externo_accuracy": 0.8571,
+      "externo_f1_macro": 0.8518,
+      "tiempo_entrenamiento_s": 2.86,
+      "vocab_size": 672,
+      "parametros_totales": 235656,
+      "historial": {
+        "epoch": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "train_loss": [
+          1.8892,
+          1.2456,
+          0.4984,
+          0.2654,
+          0.165,
+          0.1057,
+          0.0621,
+          0.0542,
+          0.0335,
+          0.034,
+          0.0198,
+          0.0164,
+          0.014,
+          0.0105,
+          0.0146,
+          0.0152,
+          0.0099,
+          0.0076,
+          0.0106,
+          0.0121,
+          0.0103,
+          0.009,
+          0.0134,
+          0.0121,
+          0.0062,
+          0.0082,
+          0.004,
+          0.0093
+        ],
+        "val_loss": [
+          1.817,
+          1.4498,
+          1.1586,
+          1.2117,
+          1.1617,
+          1.2501,
+          1.336,
+          1.2051,
+          1.1383,
+          1.2378,
+          1.2176,
+          1.5664,
+          1.1465,
+          1.5858,
+          1.2975,
+          1.047,
+          1.2445,
+          1.2826,
+          1.2142,
+          1.1199,
+          1.2567,
+          1.3347,
+          1.1984,
+          1.3095,
+          1.1329,
+          1.1358,
+          1.3048,
+          1.2566
+        ],
+        "val_acc": [
+          0.3619,
+          0.4619,
+          0.619,
+          0.6143,
+          0.6238,
+          0.6476,
+          0.6286,
+          0.6571,
+          0.6429,
+          0.6524,
+          0.6762,
+          0.6048,
+          0.6952,
+          0.6476,
+          0.6857,
+          0.719,
+          0.681,
+          0.719,
+          0.7286,
+          0.7667,
+          0.719,
+          0.7048,
+          0.7476,
+          0.7095,
+          0.7619,
+          0.7381,
+          0.6952,
+          0.7476
+        ],
+        "val_f1": [
+          0.3151,
+          0.4476,
+          0.6175,
+          0.5929,
+          0.6231,
+          0.6263,
+          0.6078,
+          0.6436,
+          0.632,
+          0.6469,
+          0.6716,
+          0.5699,
+          0.6915,
+          0.6446,
+          0.6802,
+          0.7177,
+          0.6805,
+          0.7194,
+          0.7296,
+          0.7702,
+          0.7173,
+          0.7048,
+          0.751,
+          0.7073,
+          0.7629,
+          0.7421,
+          0.6965,
+          0.7501
+        ]
+      }
+    },
+    "beto": {
+      "nombre": "BETO Fine-tuned (Unidad 2)",
+      "modelo_base": "dccuchile/bert-base-spanish-wwm-cased",
+      "val_accuracy": 0.7286,
+      "val_f1_macro": 0.7312,
+      "test_accuracy": 0.8333,
+      "test_precision_macro": 0.8465,
+      "test_recall_macro": 0.8333,
+      "test_f1_macro": 0.833,
+      "test_f1_weighted": 0.833,
+      "cv_f1_folds": [
+        0.8859,
+        0.8667,
+        0.9711,
+        0.8889,
+        0.8754
+      ],
+      "cv_f1_mean": 0.8976,
+      "cv_f1_std": 0.0376,
+      "externo_accuracy": 0.9643,
+      "externo_f1_macro": 0.9637,
+      "tiempo_entrenamiento_s": 14.57,
+      "parametros_totales": 109856263,
+      "reporte_por_clase": {
+        "Admisión y Modalidades": {
+          "precision": 0.9583333333333334,
+          "recall": 0.7666666666666667,
+          "f1-score": 0.8518518518518519,
+          "support": 30.0
+        },
+        "CEPRE-UNA y Carreras": {
+          "precision": 0.8,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.8615384615384616,
+          "support": 30.0
+        },
+        "Matrícula y Gestión Académica": {
+          "precision": 0.782608695652174,
+          "recall": 0.6,
+          "f1-score": 0.6792452830188679,
+          "support": 30.0
+        },
+        "Trámites, Prácticas y Grados": {
+          "precision": 0.7,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.8,
+          "support": 30.0
+        },
+        "Bienestar Universitario y Becas": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1-score": 0.9473684210526315,
+          "support": 30.0
+        },
+        "Normativa y Gestión Docente": {
+          "precision": 0.71875,
+          "recall": 0.7666666666666667,
+          "f1-score": 0.7419354838709677,
+          "support": 30.0
+        },
+        "Investigación y Repositorio": {
+          "precision": 0.9655172413793104,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9491525423728814,
+          "support": 30.0
+        },
+        "accuracy": 0.8333333333333334,
+        "macro avg": {
+          "precision": 0.8464584671949739,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.833013149100809,
+          "support": 210.0
+        },
+        "weighted avg": {
+          "precision": 0.8464584671949739,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8330131491008088,
+          "support": 210.0
+        }
+      },
+      "historial": {
+        "epoch": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "train_loss": [
+          1.7877,
+          0.5474,
+          0.052,
+          0.014,
+          0.0101
+        ],
+        "val_loss": [
+          1.4784,
+          0.8756,
+          0.9874,
+          0.9311,
+          0.9449
+        ],
+        "val_acc": [
+          0.5238,
+          0.6667,
+          0.7048,
+          0.7286,
+          0.7095
+        ],
+        "val_f1": [
+          0.4935,
+          0.6642,
+          0.7069,
+          0.7312,
+          0.7127
+        ]
+      }
+    }
+  },
+  "errores_beto_test": [
+    {
+      "consulta": "¿Dónde puedo revisar la malla curricular y el perfil profesional de EPIS?",
+      "real": "CEPRE-UNA y Carreras",
+      "predicha": "Normativa y Gestión Docente",
+      "confianza": 0.9853
+    },
+    {
+      "consulta": "¿Me podría indicar dónde puedo revisar la malla curricular y el perfil profesional de EPIS en la UNA Puno?",
+      "real": "CEPRE-UNA y Carreras",
+      "predicha": "Normativa y Gestión Docente",
+      "confianza": 0.9834
+    },
+    {
+      "consulta": "¿La UNA Puno cuenta con tuna universitaria, teatro o grupos de música?",
+      "real": "Bienestar Universitario y Becas",
+      "predicha": "CEPRE-UNA y Carreras",
+      "confianza": 0.9685
+    },
+    {
+      "consulta": "¿Cómo se solicita la ampliación de plazo para subir notas al sistema académico?",
+      "real": "Normativa y Gestión Docente",
+      "predicha": "Matrícula y Gestión Académica",
+      "confianza": 0.9658
+    },
+    {
+      "consulta": "Para el presente semestre, ¿La UNA Puno cuenta con tuna universitaria, teatro o grupos de música este año?",
+      "real": "Bienestar Universitario y Becas",
+      "predicha": "CEPRE-UNA y Carreras",
+      "confianza": 0.9612
+    },
+    {
+      "consulta": "Buenas tardes, ¿Cómo se solicita la ampliación de plazo para subir notas al sistema académico este año?",
+      "real": "Normativa y Gestión Docente",
+      "predicha": "Matrícula y Gestión Académica",
+      "confianza": 0.9556
+    },
+    {
+      "consulta": "Necesito información: ¿Quiénes pueden llevar cursos dirigidos o cursos de nivelación en ciclo de verano en la UNA Puno?",
+      "real": "Matrícula y Gestión Académica",
+      "predicha": "CEPRE-UNA y Carreras",
+      "confianza": 0.9534
+    },
+    {
+      "consulta": "¿Cuántas preguntas de razonamiento matemático y verbal vienen en el examen general?",
+      "real": "Admisión y Modalidades",
+      "predicha": "CEPRE-UNA y Carreras",
+      "confianza": 0.9493
+    },
+    {
+      "consulta": "En la UNA Puno, ¿Cómo se solicita la ampliación de plazo para subir notas al sistema académico?",
+      "real": "Normativa y Gestión Docente",
+      "predicha": "Matrícula y Gestión Académica",
+      "confianza": 0.9434
+    },
+    {
+      "consulta": "Hola, quisiera saber cómo se solicita la ampliación de plazo para subir notas al sistema académico, por favor.",
+      "real": "Normativa y Gestión Docente",
+      "predicha": "Matrícula y Gestión Académica",
+      "confianza": 0.933
+    },
+    {
+      "consulta": "Por favor, ¿Las actas de evaluación deben entregarse firmadas a la Dirección de Escuela en la UNA Puno?",
+      "real": "Normativa y Gestión Docente",
+      "predicha": "Trámites, Prácticas y Grados",
+      "confianza": 0.9014
+    },
+    {
+      "consulta": "¿Las actas de evaluación deben entregarse firmadas a la Dirección de Escuela?",
+      "real": "Normativa y Gestión Docente",
+      "predicha": "Trámites, Prácticas y Grados",
+      "confianza": 0.8953
+    },
+    {
+      "consulta": "Por favor, ¿Cuántas preguntas de razonamiento matemático y verbal vienen en el examen general (EPIS / FIMEES)?",
+      "real": "Admisión y Modalidades",
+      "predicha": "CEPRE-UNA y Carreras",
+      "confianza": 0.8655
+    },
+    {
+      "consulta": "¿Qué trámites hago si ya ingresé y necesito sacar mi constancia de ingreso?",
+      "real": "Admisión y Modalidades",
+      "predicha": "Trámites, Prácticas y Grados",
+      "confianza": 0.8489
+    },
+    {
+      "consulta": "¿Puedo postular al comedor si soy cachimbo recién matriculado?",
+      "real": "Bienestar Universitario y Becas",
+      "predicha": "Admisión y Modalidades",
+      "confianza": 0.8426
+    },
+    {
+      "consulta": "¿Me podría indicar como saco mi constancia de ingreso despues de salir en la lista de ingresantes (EPIS / FIMEES)?",
+      "real": "Admisión y Modalidades",
+      "predicha": "Trámites, Prácticas y Grados",
+      "confianza": 0.8384
+    },
+    {
+      "consulta": "¿Me podría indicar cómo se solicita la ampliación de plazo para subir notas al sistema académico en la UNA Puno?",
+      "real": "Normativa y Gestión Docente",
+      "predicha": "Matrícula y Gestión Académica",
+      "confianza": 0.8375
+    },
+    {
+      "consulta": "Consulta rápida: ¿Quiénes pueden llevar cursos dirigidos o cursos de nivelación en ciclo de verano (EPIS / FIMEES)?",
+      "real": "Matrícula y Gestión Académica",
+      "predicha": "CEPRE-UNA y Carreras",
+      "confianza": 0.8296
+    },
+    {
+      "consulta": "Necesito información: como saco mi constancia de ingreso despues de salir en la lista de ingresantes",
+      "real": "Admisión y Modalidades",
+      "predicha": "Trámites, Prácticas y Grados",
+      "confianza": 0.8063
+    },
+    {
+      "consulta": "¿Qué necesito para adecuarme a un nuevo plan de estudios en mi escuela?",
+      "real": "Matrícula y Gestión Académica",
+      "predicha": "Normativa y Gestión Docente",
+      "confianza": 0.7835
+    },
+    {
+      "consulta": "como saco mi constancia de ingreso despues de salir en la lista de ingresantes",
+      "real": "Admisión y Modalidades",
+      "predicha": "Trámites, Prácticas y Grados",
+      "confianza": 0.7544
+    },
+    {
+      "consulta": "Buenas tardes, ¿Qué requisitos exige CONCYTEC para la incorporación al registro nacional RENACYT (EPIS / FIMEES)?",
+      "real": "Investigación y Repositorio",
+      "predicha": "Trámites, Prácticas y Grados",
+      "confianza": 0.7495
+    },
+    {
+      "consulta": "¿Me podría indicar qué documentos debo presentar ante la Comisión de Convalidaciones este año?",
+      "real": "Matrícula y Gestión Académica",
+      "predicha": "Trámites, Prácticas y Grados",
+      "confianza": 0.7165
+    },
+    {
+      "consulta": "Para el presente semestre, ¿Quiénes pueden llevar cursos dirigidos o cursos de nivelación en ciclo de verano (EPIS / FIMEES)?",
+      "real": "Matrícula y Gestión Académica",
+      "predicha": "Normativa y Gestión Docente",
+      "confianza": 0.6941
+    },
+    {
+      "consulta": "¿La tesis para titularme puede hacerse en pares o solo de manera individual?",
+      "real": "Trámites, Prácticas y Grados",
+      "predicha": "CEPRE-UNA y Carreras",
+      "confianza": 0.6868
+    },
+    {
+      "consulta": "Para el presente semestre, ¿Qué documentos debo presentar ante la Comisión de Convalidaciones este año?",
+      "real": "Matrícula y Gestión Académica",
+      "predicha": "Trámites, Prácticas y Grados",
+      "confianza": 0.666
+    },
+    {
+      "consulta": "¿Qué documentos debo presentar ante la Comisión de Convalidaciones?",
+      "real": "Matrícula y Gestión Académica",
+      "predicha": "Trámites, Prácticas y Grados",
+      "confianza": 0.6146
+    },
+    {
+      "consulta": "¿Quiénes pueden llevar cursos dirigidos o cursos de nivelación en ciclo de verano?",
+      "real": "Matrícula y Gestión Académica",
+      "predicha": "Normativa y Gestión Docente",
+      "confianza": 0.6046
+    },
+    {
+      "consulta": "¿Cuál es el papel de la Dirección de Producción Intelectual y Editorial Universitaria?",
+      "real": "Investigación y Repositorio",
+      "predicha": "Normativa y Gestión Docente",
+      "confianza": 0.5933
+    },
+    {
+      "consulta": "Para el presente semestre, como es el traslado interno para cambiarme a ingenieria de sistemas actualmente",
+      "real": "Admisión y Modalidades",
+      "predicha": "Trámites, Prácticas y Grados",
+      "confianza": 0.5931
+    },
+    {
+      "consulta": "Disculpe, ¿Qué necesito para adecuarme a un nuevo plan de estudios en mi escuela, por favor?",
+      "real": "Matrícula y Gestión Académica",
+      "predicha": "Normativa y Gestión Docente",
+      "confianza": 0.5921
+    },
+    {
+      "consulta": "Hola, quisiera saber qué necesito para adecuarme a un nuevo plan de estudios en mi escuela, por favor.",
+      "real": "Matrícula y Gestión Académica",
+      "predicha": "Normativa y Gestión Docente",
+      "confianza": 0.5708
+    },
+    {
+      "consulta": "Consulta rápida: ¿Qué documentos debo presentar ante la Comisión de Convalidaciones, por favor?",
+      "real": "Matrícula y Gestión Académica",
+      "predicha": "Trámites, Prácticas y Grados",
+      "confianza": 0.4877
+    },
+    {
+      "consulta": "Necesito información: ¿Qué necesito para adecuarme a un nuevo plan de estudios en mi escuela actualmente?",
+      "real": "Matrícula y Gestión Académica",
+      "predicha": "Normativa y Gestión Docente",
+      "confianza": 0.4649
+    },
+    {
+      "consulta": "Necesito información: ¿La tesis para titularme puede hacerse en pares o solo de manera individual (EPIS / FIMEES)?",
+      "real": "Trámites, Prácticas y Grados",
+      "predicha": "Investigación y Repositorio",
+      "confianza": 0.4279
+    }
+  ],
+  "errores_mlp_test": [
+    {
+      "consulta": "¿Me podría indicar como saco mi constancia de ingreso despues de salir en la lista de ingresantes (EPIS / FIMEES)?",
+      "real": "Admisión y Modalidades",
+      "predicha": "Trámites, Prácticas y Grados",
+      "confianza": 0.215
+    },
+    {
+      "consulta": "como es el traslado interno para cambiarme a ingenieria de sistemas",
+      "real": "Admisión y Modalidades",
+      "predicha": "CEPRE-UNA y Carreras",
+      "confianza": 0.2139
+    },
+    {
+      "consulta": "Hola, quisiera saber como saco mi constancia de ingreso despues de salir en la lista de ingresantes en la UNA Puno.",
+      "real": "Admisión y Modalidades",
+      "predicha": "Trámites, Prácticas y Grados",
+      "confianza": 0.2076
+    },
+    {
+      "consulta": "Buenas tardes, ¿Dónde solicito el reporte oficial de originalidad Turnitin antes de la sustentación este año?",
+      "real": "Investigación y Repositorio",
+      "predicha": "Bienestar Universitario y Becas",
+      "confianza": 0.2066
+    },
+    {
+      "consulta": "Para el presente semestre, ¿Dónde solicito el reporte oficial de originalidad Turnitin antes de la sustentación este año?",
+      "real": "Investigación y Repositorio",
+      "predicha": "Bienestar Universitario y Becas",
+      "confianza": 0.2064
+    },
+    {
+      "consulta": "como saco mi constancia de ingreso despues de salir en la lista de ingresantes",
+      "real": "Admisión y Modalidades",
+      "predicha": "Trámites, Prácticas y Grados",
+      "confianza": 0.2059
+    },
+    {
+      "consulta": "Por favor, ¿Cuántas preguntas de razonamiento matemático y verbal vienen en el examen general (EPIS / FIMEES)?",
+      "real": "Admisión y Modalidades",
+      "predicha": "Trámites, Prácticas y Grados",
+      "confianza": 0.2049
+    },
+    {
+      "consulta": "Para el presente semestre, como es el traslado interno para cambiarme a ingenieria de sistemas actualmente",
+      "real": "Admisión y Modalidades",
+      "predicha": "CEPRE-UNA y Carreras",
+      "confianza": 0.2047
+    },
+    {
+      "consulta": "Consulta rápida: ¿Cuál es el papel de la Dirección de Producción Intelectual y Editorial Universitaria en la UNA Puno?",
+      "real": "Investigación y Repositorio",
+      "predicha": "Bienestar Universitario y Becas",
+      "confianza": 0.2041
+    },
+    {
+      "consulta": "Disculpe, si falte mas del 30 por ciento me inhabilitan del curso en la UNA Puno",
+      "real": "Matrícula y Gestión Académica",
+      "predicha": "Bienestar Universitario y Becas",
+      "confianza": 0.2039
+    }
+  ],
+  "rag_sbert_solo": {
+    "recall_at_1": 0.7143,
+    "recall_at_3": 0.8214,
+    "mrr": 0.7679
+  },
+  "rag_integrado": {
+    "recall_at_1": 0.8214,
+    "recall_at_3": 0.8929,
+    "mrr": 0.875
+  },
+  "rag_detalles_integrado": [
+    {
+      "consulta": "Quiero postular en el próximo examen general, ¿qué papeles obligatorios debo llevar para inscribirme?",
+      "esperado": "ADM-01",
+      "recuperado_top1": "ADM-01",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.6611,
+      "confianza_beto": 0.9926,
+      "categoria_pred": "Admisión y Modalidades"
+    },
+    {
+      "consulta": "Terminé primero en mi promoción del colegio, ¿puedo ingresar sin examen general?",
+      "esperado": "ADM-02",
+      "recuperado_top1": "ADM-05",
+      "acierto_top1": false,
+      "acierto_top3": false,
+      "similitud": 0.5809,
+      "confianza_beto": 0.9926,
+      "categoria_pred": "Admisión y Modalidades"
+    },
+    {
+      "consulta": "Estudio en otra universidad y ya aprobé dos años, ¿cómo me paso a la UNA Puno?",
+      "esperado": "ADM-05",
+      "recuperado_top1": "ADM-05",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.6188,
+      "confianza_beto": 0.976,
+      "categoria_pred": "Admisión y Modalidades"
+    },
+    {
+      "consulta": "¿Qué sucede si un postulante entra al examen con audífonos o teléfono móvil?",
+      "esperado": "ADM-06",
+      "recuperado_top1": "ADM-06",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.6212,
+      "confianza_beto": 0.9909,
+      "categoria_pred": "Admisión y Modalidades"
+    },
+    {
+      "consulta": "¿Cómo se logra el ingreso directo estudiando en el centro preuniversitario de la UNA?",
+      "esperado": "CEP-01",
+      "recuperado_top1": "CEP-01",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.5633,
+      "confianza_beto": 0.6977,
+      "categoria_pred": "CEPRE-UNA y Carreras"
+    },
+    {
+      "consulta": "¿Puedo prepararme en el CEPRE-UNA desde Juliaca o por internet?",
+      "esperado": "CEP-02",
+      "recuperado_top1": "CEP-02",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.5048,
+      "confianza_beto": 0.9931,
+      "categoria_pred": "CEPRE-UNA y Carreras"
+    },
+    {
+      "consulta": "¿Cuánto dura Ingeniería de Sistemas y qué áreas tecnológicas enseña en la UNA Puno?",
+      "esperado": "CEP-04",
+      "recuperado_top1": "CEP-04",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.6,
+      "confianza_beto": 0.9928,
+      "categoria_pred": "CEPRE-UNA y Carreras"
+    },
+    {
+      "consulta": "¿Puedo acreditar quechua o inglés en el CIUNA para cumplir el requisito de idioma?",
+      "esperado": "CEP-06",
+      "recuperado_top1": "CEP-06",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.6553,
+      "confianza_beto": 0.9924,
+      "categoria_pred": "CEPRE-UNA y Carreras"
+    },
+    {
+      "consulta": "Me pasé de la fecha regular del SIGA, ¿todavía puedo hacer matrícula extemporánea?",
+      "esperado": "MAT-01",
+      "recuperado_top1": "MAT-01",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.3997,
+      "confianza_beto": 0.9928,
+      "categoria_pred": "Matrícula y Gestión Académica"
+    },
+    {
+      "consulta": "Si ya reprobé una materia dos veces y la vuelvo a jalar una tercera vez, ¿qué me pasa?",
+      "esperado": "MAT-02",
+      "recuperado_top1": "MAT-05",
+      "acierto_top1": false,
+      "acierto_top3": true,
+      "similitud": 0.1476,
+      "confianza_beto": 0.9912,
+      "categoria_pred": "Matrícula y Gestión Académica"
+    },
+    {
+      "consulta": "¿Con cuántas faltas me inhabilitan y cuál es la nota mínima para aprobar?",
+      "esperado": "MAT-03",
+      "recuperado_top1": "MAT-03",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.6029,
+      "confianza_beto": 0.9919,
+      "categoria_pred": "Matrícula y Gestión Académica"
+    },
+    {
+      "consulta": "Por motivos de salud no estudiaré este ciclo, ¿cómo tramito mi reserva de matrícula?",
+      "esperado": "MAT-04",
+      "recuperado_top1": "MAT-04",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.5294,
+      "confianza_beto": 0.9929,
+      "categoria_pred": "Matrícula y Gestión Académica"
+    },
+    {
+      "consulta": "Estoy en octavo ciclo de Sistemas y necesito la carta de presentación para mis prácticas",
+      "esperado": "TRA-01",
+      "recuperado_top1": "TRA-01",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.4619,
+      "confianza_beto": 0.9832,
+      "categoria_pred": "Trámites, Prácticas y Grados"
+    },
+    {
+      "consulta": "Ya acabé todos mis créditos, ¿qué requisitos debo juntar para tramitar el grado de bachiller?",
+      "esperado": "TRA-02",
+      "recuperado_top1": "TRA-04",
+      "acierto_top1": false,
+      "acierto_top3": false,
+      "similitud": 0.6067,
+      "confianza_beto": 0.9841,
+      "categoria_pred": "Trámites, Prácticas y Grados"
+    },
+    {
+      "consulta": "¿Además de la tesis existe otra modalidad para sacar mi título profesional?",
+      "esperado": "TRA-03",
+      "recuperado_top1": "TRA-03",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.5883,
+      "confianza_beto": 0.9758,
+      "categoria_pred": "Trámites, Prácticas y Grados"
+    },
+    {
+      "consulta": "Necesito mi récord académico y una constancia de tercio superior, ¿cómo la solicito?",
+      "esperado": "TRA-04",
+      "recuperado_top1": "TRA-04",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.65,
+      "confianza_beto": 0.9901,
+      "categoria_pred": "Trámites, Prácticas y Grados"
+    },
+    {
+      "consulta": "¿Cómo postulo al comedor universitario y qué pide la asistente social?",
+      "esperado": "BIE-01",
+      "recuperado_top1": "BIE-01",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.4458,
+      "confianza_beto": 0.9931,
+      "categoria_pred": "Bienestar Universitario y Becas"
+    },
+    {
+      "consulta": "Vengo de provincia y necesito vivienda estudiantil, ¿cómo aplico a la residencia?",
+      "esperado": "BIE-02",
+      "recuperado_top1": "BIE-02",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.6465,
+      "confianza_beto": 0.9935,
+      "categoria_pred": "Bienestar Universitario y Becas"
+    },
+    {
+      "consulta": "¿Hay psicólogo o dentista gratuito para alumnos dentro de la universidad?",
+      "esperado": "BIE-03",
+      "recuperado_top1": "BIE-03",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.5554,
+      "confianza_beto": 0.9911,
+      "categoria_pred": "Bienestar Universitario y Becas"
+    },
+    {
+      "consulta": "¿Dónde se gestiona el carné universitario de SUNEDU para pagar medio pasaje?",
+      "esperado": "BIE-05",
+      "recuperado_top1": "BIE-05",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.7596,
+      "confianza_beto": 0.9913,
+      "categoria_pred": "Bienestar Universitario y Becas"
+    },
+    {
+      "consulta": "¿Cómo se asignan las horas lectivas y no lectivas de un profesor a tiempo completo?",
+      "esperado": "DOC-01",
+      "recuperado_top1": "DOC-06",
+      "acierto_top1": false,
+      "acierto_top3": false,
+      "similitud": 0.5619,
+      "confianza_beto": 0.9918,
+      "categoria_pred": "Normativa y Gestión Docente"
+    },
+    {
+      "consulta": "¿Qué elementos obligatorios debe tener el sílabo por competencias antes de empezar clases?",
+      "esperado": "DOC-02",
+      "recuperado_top1": "DOC-02",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.7957,
+      "confianza_beto": 0.3967,
+      "categoria_pred": "Normativa y Gestión Docente"
+    },
+    {
+      "consulta": "Me equivoqué al digitar una nota y el acta ya cerró, ¿cómo pido rectificación?",
+      "esperado": "DOC-03",
+      "recuperado_top1": "DOC-03",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.3663,
+      "confianza_beto": 0.9863,
+      "categoria_pred": "Normativa y Gestión Docente"
+    },
+    {
+      "consulta": "Soy docente ordinario y deseo pedir licencia para asistir a un congreso internacional",
+      "esperado": "DOC-05",
+      "recuperado_top1": "DOC-04",
+      "acierto_top1": false,
+      "acierto_top3": true,
+      "similitud": 0.4928,
+      "confianza_beto": 0.9832,
+      "categoria_pred": "Normativa y Gestión Docente"
+    },
+    {
+      "consulta": "¿Cómo participo en los concursos de proyectos de investigación financiados con canon o FEDU?",
+      "esperado": "INV-01",
+      "recuperado_top1": "INV-01",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.6055,
+      "confianza_beto": 0.991,
+      "categoria_pred": "Investigación y Repositorio"
+    },
+    {
+      "consulta": "¿Cómo debo colocar la afiliación de la UNA Puno en un paper para Scopus y RENACYT?",
+      "esperado": "INV-03",
+      "recuperado_top1": "INV-03",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.4608,
+      "confianza_beto": 0.9933,
+      "categoria_pred": "Investigación y Repositorio"
+    },
+    {
+      "consulta": "¿Cómo se verifica la similitud en Turnitin y se sube la tesis al repositorio digital?",
+      "esperado": "INV-04",
+      "recuperado_top1": "INV-04",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.5748,
+      "confianza_beto": 0.9932,
+      "categoria_pred": "Investigación y Repositorio"
+    },
+    {
+      "consulta": "Mi estudio recogerá datos personales de personas, ¿debo pasar por el Comité de Ética?",
+      "esperado": "INV-06",
+      "recuperado_top1": "INV-06",
+      "acierto_top1": true,
+      "acierto_top3": true,
+      "similitud": 0.7047,
+      "confianza_beto": 0.9911,
+      "categoria_pred": "Investigación y Repositorio"
+    }
+  ],
+  "barrido_umbrales": [
+    {
+      "umbral": 0.3,
+      "aceptacion_en_dominio": 0.9643,
+      "rechazo_fuera_dominio": 1.0,
+      "exactitud_balanceada": 0.9821
+    },
+    {
+      "umbral": 0.35,
+      "aceptacion_en_dominio": 0.9643,
+      "rechazo_fuera_dominio": 1.0,
+      "exactitud_balanceada": 0.9821
+    },
+    {
+      "umbral": 0.4,
+      "aceptacion_en_dominio": 0.8929,
+      "rechazo_fuera_dominio": 1.0,
+      "exactitud_balanceada": 0.9464
+    },
+    {
+      "umbral": 0.45,
+      "aceptacion_en_dominio": 0.8571,
+      "rechazo_fuera_dominio": 1.0,
+      "exactitud_balanceada": 0.9286
+    },
+    {
+      "umbral": 0.5,
+      "aceptacion_en_dominio": 0.75,
+      "rechazo_fuera_dominio": 1.0,
+      "exactitud_balanceada": 0.875
+    },
+    {
+      "umbral": 0.55,
+      "aceptacion_en_dominio": 0.6786,
+      "rechazo_fuera_dominio": 1.0,
+      "exactitud_balanceada": 0.8393
+    },
+    {
+      "umbral": 0.6,
+      "aceptacion_en_dominio": 0.4643,
+      "rechazo_fuera_dominio": 1.0,
+      "exactitud_balanceada": 0.7321
+    }
+  ],
+  "umbral_optimo": 0.3,
+  "consultas_externas_similitud": [
+    {
+      "consulta": "Quiero postular en el próximo examen general, ¿qué papeles obligatorios debo llevar para inscribirme?",
+      "en_dominio": true,
+      "similitud": 0.6611,
+      "top1_doc": "ADM-01",
+      "categoria_pred": "Admisión y Modalidades"
+    },
+    {
+      "consulta": "Terminé primero en mi promoción del colegio, ¿puedo ingresar sin examen general?",
+      "en_dominio": true,
+      "similitud": 0.5809,
+      "top1_doc": "ADM-05",
+      "categoria_pred": "Admisión y Modalidades"
+    },
+    {
+      "consulta": "Estudio en otra universidad y ya aprobé dos años, ¿cómo me paso a la UNA Puno?",
+      "en_dominio": true,
+      "similitud": 0.6188,
+      "top1_doc": "ADM-05",
+      "categoria_pred": "Admisión y Modalidades"
+    },
+    {
+      "consulta": "¿Qué sucede si un postulante entra al examen con audífonos o teléfono móvil?",
+      "en_dominio": true,
+      "similitud": 0.6212,
+      "top1_doc": "ADM-06",
+      "categoria_pred": "Admisión y Modalidades"
+    },
+    {
+      "consulta": "¿Cómo se logra el ingreso directo estudiando en el centro preuniversitario de la UNA?",
+      "en_dominio": true,
+      "similitud": 0.5633,
+      "top1_doc": "CEP-01",
+      "categoria_pred": "CEPRE-UNA y Carreras"
+    },
+    {
+      "consulta": "¿Puedo prepararme en el CEPRE-UNA desde Juliaca o por internet?",
+      "en_dominio": true,
+      "similitud": 0.5048,
+      "top1_doc": "CEP-02",
+      "categoria_pred": "CEPRE-UNA y Carreras"
+    },
+    {
+      "consulta": "¿Cuánto dura Ingeniería de Sistemas y qué áreas tecnológicas enseña en la UNA Puno?",
+      "en_dominio": true,
+      "similitud": 0.6,
+      "top1_doc": "CEP-04",
+      "categoria_pred": "CEPRE-UNA y Carreras"
+    },
+    {
+      "consulta": "¿Puedo acreditar quechua o inglés en el CIUNA para cumplir el requisito de idioma?",
+      "en_dominio": true,
+      "similitud": 0.6553,
+      "top1_doc": "CEP-06",
+      "categoria_pred": "CEPRE-UNA y Carreras"
+    },
+    {
+      "consulta": "Me pasé de la fecha regular del SIGA, ¿todavía puedo hacer matrícula extemporánea?",
+      "en_dominio": true,
+      "similitud": 0.3997,
+      "top1_doc": "MAT-01",
+      "categoria_pred": "Matrícula y Gestión Académica"
+    },
+    {
+      "consulta": "Si ya reprobé una materia dos veces y la vuelvo a jalar una tercera vez, ¿qué me pasa?",
+      "en_dominio": true,
+      "similitud": 0.1476,
+      "top1_doc": "MAT-05",
+      "categoria_pred": "Matrícula y Gestión Académica"
+    },
+    {
+      "consulta": "¿Con cuántas faltas me inhabilitan y cuál es la nota mínima para aprobar?",
+      "en_dominio": true,
+      "similitud": 0.6029,
+      "top1_doc": "MAT-03",
+      "categoria_pred": "Matrícula y Gestión Académica"
+    },
+    {
+      "consulta": "Por motivos de salud no estudiaré este ciclo, ¿cómo tramito mi reserva de matrícula?",
+      "en_dominio": true,
+      "similitud": 0.5294,
+      "top1_doc": "MAT-04",
+      "categoria_pred": "Matrícula y Gestión Académica"
+    },
+    {
+      "consulta": "Estoy en octavo ciclo de Sistemas y necesito la carta de presentación para mis prácticas",
+      "en_dominio": true,
+      "similitud": 0.4619,
+      "top1_doc": "TRA-01",
+      "categoria_pred": "Trámites, Prácticas y Grados"
+    },
+    {
+      "consulta": "Ya acabé todos mis créditos, ¿qué requisitos debo juntar para tramitar el grado de bachiller?",
+      "en_dominio": true,
+      "similitud": 0.6067,
+      "top1_doc": "TRA-04",
+      "categoria_pred": "Trámites, Prácticas y Grados"
+    },
+    {
+      "consulta": "¿Además de la tesis existe otra modalidad para sacar mi título profesional?",
+      "en_dominio": true,
+      "similitud": 0.5883,
+      "top1_doc": "TRA-03",
+      "categoria_pred": "Trámites, Prácticas y Grados"
+    },
+    {
+      "consulta": "Necesito mi récord académico y una constancia de tercio superior, ¿cómo la solicito?",
+      "en_dominio": true,
+      "similitud": 0.65,
+      "top1_doc": "TRA-04",
+      "categoria_pred": "Trámites, Prácticas y Grados"
+    },
+    {
+      "consulta": "¿Cómo postulo al comedor universitario y qué pide la asistente social?",
+      "en_dominio": true,
+      "similitud": 0.4458,
+      "top1_doc": "BIE-01",
+      "categoria_pred": "Bienestar Universitario y Becas"
+    },
+    {
+      "consulta": "Vengo de provincia y necesito vivienda estudiantil, ¿cómo aplico a la residencia?",
+      "en_dominio": true,
+      "similitud": 0.6465,
+      "top1_doc": "BIE-02",
+      "categoria_pred": "Bienestar Universitario y Becas"
+    },
+    {
+      "consulta": "¿Hay psicólogo o dentista gratuito para alumnos dentro de la universidad?",
+      "en_dominio": true,
+      "similitud": 0.5554,
+      "top1_doc": "BIE-03",
+      "categoria_pred": "Bienestar Universitario y Becas"
+    },
+    {
+      "consulta": "¿Dónde se gestiona el carné universitario de SUNEDU para pagar medio pasaje?",
+      "en_dominio": true,
+      "similitud": 0.7596,
+      "top1_doc": "BIE-05",
+      "categoria_pred": "Bienestar Universitario y Becas"
+    },
+    {
+      "consulta": "¿Cómo se asignan las horas lectivas y no lectivas de un profesor a tiempo completo?",
+      "en_dominio": true,
+      "similitud": 0.5619,
+      "top1_doc": "DOC-06",
+      "categoria_pred": "Normativa y Gestión Docente"
+    },
+    {
+      "consulta": "¿Qué elementos obligatorios debe tener el sílabo por competencias antes de empezar clases?",
+      "en_dominio": true,
+      "similitud": 0.7957,
+      "top1_doc": "DOC-02",
+      "categoria_pred": "Normativa y Gestión Docente"
+    },
+    {
+      "consulta": "Me equivoqué al digitar una nota y el acta ya cerró, ¿cómo pido rectificación?",
+      "en_dominio": true,
+      "similitud": 0.3663,
+      "top1_doc": "DOC-03",
+      "categoria_pred": "Normativa y Gestión Docente"
+    },
+    {
+      "consulta": "Soy docente ordinario y deseo pedir licencia para asistir a un congreso internacional",
+      "en_dominio": true,
+      "similitud": 0.4928,
+      "top1_doc": "DOC-04",
+      "categoria_pred": "Normativa y Gestión Docente"
+    },
+    {
+      "consulta": "¿Cómo participo en los concursos de proyectos de investigación financiados con canon o FEDU?",
+      "en_dominio": true,
+      "similitud": 0.6055,
+      "top1_doc": "INV-01",
+      "categoria_pred": "Investigación y Repositorio"
+    },
+    {
+      "consulta": "¿Cómo debo colocar la afiliación de la UNA Puno en un paper para Scopus y RENACYT?",
+      "en_dominio": true,
+      "similitud": 0.4608,
+      "top1_doc": "INV-03",
+      "categoria_pred": "Investigación y Repositorio"
+    },
+    {
+      "consulta": "¿Cómo se verifica la similitud en Turnitin y se sube la tesis al repositorio digital?",
+      "en_dominio": true,
+      "similitud": 0.5748,
+      "top1_doc": "INV-04",
+      "categoria_pred": "Investigación y Repositorio"
+    },
+    {
+      "consulta": "Mi estudio recogerá datos personales de personas, ¿debo pasar por el Comité de Ética?",
+      "en_dominio": true,
+      "similitud": 0.7047,
+      "top1_doc": "INV-06",
+      "categoria_pred": "Investigación y Repositorio"
+    },
+    {
+      "consulta": "¿Cuál es la receta tradicional para preparar ceviche peruano en casa?",
+      "en_dominio": false,
+      "similitud": 0.2574,
+      "top1_doc": "CEP-06",
+      "categoria_pred": "CEPRE-UNA y Carreras"
+    },
+    {
+      "consulta": "¿A qué hora juega el Real Madrid contra el Barcelona por la Champions League?",
+      "en_dominio": false,
+      "similitud": 0.1258,
+      "top1_doc": "MAT-05",
+      "categoria_pred": "Matrícula y Gestión Académica"
+    },
+    {
+      "consulta": "¿Cuánto cuesta un pasaje en bus cama de Puno a Arequipa mañana?",
+      "en_dominio": false,
+      "similitud": 0.2411,
+      "top1_doc": "ADM-05",
+      "categoria_pred": "Admisión y Modalidades"
+    },
+    {
+      "consulta": "¿Cómo cambio la contraseña de mi cuenta de Netflix desde el televisor?",
+      "en_dominio": false,
+      "similitud": 0.0502,
+      "top1_doc": "INV-03",
+      "categoria_pred": "Investigación y Repositorio"
+    },
+    {
+      "consulta": "¿Qué clima hará en París durante el mes de julio?",
+      "en_dominio": false,
+      "similitud": 0.228,
+      "top1_doc": "BIE-05",
+      "categoria_pred": "Bienestar Universitario y Becas"
+    },
+    {
+      "consulta": "¿Cuál es el precio del dólar hoy en las casas de cambio de Lima?",
+      "en_dominio": false,
+      "similitud": 0.2702,
+      "top1_doc": "BIE-01",
+      "categoria_pred": "Bienestar Universitario y Becas"
+    },
+    {
+      "consulta": "Recomiéndame una película de ciencia ficción para ver este fin de semana",
+      "en_dominio": false,
+      "similitud": 0.0678,
+      "top1_doc": "BIE-06",
+      "categoria_pred": "Bienestar Universitario y Becas"
+    }
+  ],
+  "latencias": {
+    "mlp_cpu_ms": 0.36,
+    "cnn_cuda_ms": 0.78,
+    "beto_cpu_ms": 24.53,
+    "beto_cuda_ms": 6.62,
+    "chatbot_cuda_ms": 13.64,
+    "speedup_beto_cuda_vs_cpu": 3.7
+  },
+  "demos_salida": [
+    {
+      "consulta": "¿Qué documentos necesito para inscribirme al examen general de admisión?",
+      "en_dominio": true,
+      "perfil": "Aspirante",
+      "categoria": "Admisión y Modalidades",
+      "confianza_beto": 0.9931,
+      "similitud_sbert": 0.6612,
+      "doc_id": "ADM-01",
+      "titulo": "Requisitos de inscripción para el Examen General de Admisión UNA Puno",
+      "fuente": "Reglamento General de Admisión – UNA Puno / Dirección de Admisión",
+      "oficina": "Dirección de Admisión (Ciudad Universitaria – Puno, admision.unap.edu.pe)",
+      "latencia_ms": 38.49
+    },
+    {
+      "consulta": "¿Cuánto dura Ingeniería de Sistemas en la UNA Puno y qué facultad la dicta?",
+      "en_dominio": true,
+      "perfil": "Aspirante",
+      "categoria": "CEPRE-UNA y Carreras",
+      "confianza_beto": 0.9932,
+      "similitud_sbert": 0.4773,
+      "doc_id": "CEP-04",
+      "titulo": "Escuela Profesional de Ingeniería de Sistemas (EPIS – FIMEES)",
+      "fuente": "Currículo de Estudios vigente – EPIS / FIMEES UNA Puno",
+      "oficina": "Dirección de Escuela Profesional de Ingeniería de Sistemas (EPIS)",
+      "latencia_ms": 35.33
+    },
+    {
+      "consulta": "Si jalo un curso por tercera vez, ¿qué significa matrícula condicionada?",
+      "en_dominio": true,
+      "perfil": "Estudiante",
+      "categoria": "Matrícula y Gestión Académica",
+      "confianza_beto": 0.9934,
+      "similitud_sbert": 0.5729,
+      "doc_id": "MAT-05",
+      "titulo": "Retiro de cursos, rectificación de matrícula y cursos dirigidos",
+      "fuente": "Directiva de Matrícula y Rectificación – DGA UNA Puno",
+      "oficina": "Coordinación Académica de Escuela Profesional",
+      "latencia_ms": 41.54
+    },
+    {
+      "consulta": "¿Cómo saco mi carta de presentación para prácticas preprofesionales en EPIS?",
+      "en_dominio": true,
+      "perfil": "Estudiante",
+      "categoria": "Trámites, Prácticas y Grados",
+      "confianza_beto": 0.9901,
+      "similitud_sbert": 0.6419,
+      "doc_id": "TRA-01",
+      "titulo": "Prácticas Preprofesionales en la Escuela Profesional (EPIS / FIMEES)",
+      "fuente": "Reglamento de Prácticas Preprofesionales – FIMEES / EPIS UNA Puno",
+      "oficina": "Comisión de Prácticas Preprofesionales de la Escuela (EPIS)",
+      "latencia_ms": 20.35
+    },
+    {
+      "consulta": "¿Cómo postulo al comedor universitario y qué pide la OBU?",
+      "en_dominio": true,
+      "perfil": "Estudiante",
+      "categoria": "Bienestar Universitario y Becas",
+      "confianza_beto": 0.9935,
+      "similitud_sbert": 0.4957,
+      "doc_id": "BIE-01",
+      "titulo": "Comedor Universitario: requisitos y evaluación socioeconómica",
+      "fuente": "Reglamento del Comedor Universitario – Oficina de Bienestar Universitario (OBU)",
+      "oficina": "Oficina de Bienestar Universitario (OBU) – Servicio Social",
+      "latencia_ms": 13.08
+    },
+    {
+      "consulta": "Soy docente y cerré el acta con un error de nota, ¿cómo pido rectificación?",
+      "en_dominio": true,
+      "perfil": "Docente",
+      "categoria": "Normativa y Gestión Docente",
+      "confianza_beto": 0.9892,
+      "similitud_sbert": 0.6349,
+      "doc_id": "DOC-03",
+      "titulo": "Registro de notas, cierre de actas y rectificación de calificaciones",
+      "fuente": "Reglamento de Evaluación y Actas Académicas – DGA / VRAC UNA Puno",
+      "oficina": "Dirección de Escuela Profesional / Oficina de Registro Académico",
+      "latencia_ms": 19.55
+    },
+    {
+      "consulta": "¿Cómo paso mi tesis por Turnitin y la deposito en el Repositorio Institucional?",
+      "en_dominio": true,
+      "perfil": "Docente",
+      "categoria": "Investigación y Repositorio",
+      "confianza_beto": 0.9931,
+      "similitud_sbert": 0.6351,
+      "doc_id": "INV-04",
+      "titulo": "Depósito en el Repositorio Institucional y control antiplagio (Turnitin)",
+      "fuente": "Reglamento del Repositorio Institucional y Código de Ética en Investigación – VRI",
+      "oficina": "Dirección del Repositorio Institucional – VRI UNA Puno",
+      "latencia_ms": 34.14
+    },
+    {
+      "consulta": "¿Cuál es la receta del ceviche peruano?",
+      "en_dominio": false,
+      "perfil": "Aspirante",
+      "categoria": "Fuera de dominio / Baja confianza",
+      "confianza_beto": 0.5973,
+      "similitud_sbert": 0.2611,
+      "doc_id": null,
+      "titulo": null,
+      "fuente": null,
+      "oficina": "Portal Oficial UNA Puno (unap.edu.pe) / Mesa de Partes",
+      "latencia_ms": 13.87
+    },
+    {
+      "consulta": "¿A qué hora juega el Real Madrid por la Champions League?",
+      "en_dominio": false,
+      "perfil": "Aspirante",
+      "categoria": "Fuera de dominio / Baja confianza",
+      "confianza_beto": 0.3182,
+      "similitud_sbert": 0.1329,
+      "doc_id": null,
+      "titulo": null,
+      "fuente": null,
+      "oficina": "Portal Oficial UNA Puno (unap.edu.pe) / Mesa de Partes",
+      "latencia_ms": 12.74
+    }
+  ]
+}

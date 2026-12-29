@@ -1,0 +1,8 @@
+{
+  "beto_dir": "modelos/beto_una_puno",
+  "sbert_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "alpha_semantica": 0.8,
+  "beta_intencion": 0.2,
+  "umbral_confianza": 0.3,
+  "max_len_beto": 64
+}

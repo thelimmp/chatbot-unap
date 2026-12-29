@@ -1,0 +1,212 @@
+[
+  {
+    "consulta": "Quiero postular en el próximo examen general, ¿qué papeles obligatorios debo llevar para inscribirme?",
+    "categoria_id": 0,
+    "doc_id_esperado": "ADM-01",
+    "en_dominio": true
+  },
+  {
+    "consulta": "Terminé primero en mi promoción del colegio, ¿puedo ingresar sin examen general?",
+    "categoria_id": 0,
+    "doc_id_esperado": "ADM-02",
+    "en_dominio": true
+  },
+  {
+    "consulta": "Estudio en otra universidad y ya aprobé dos años, ¿cómo me paso a la UNA Puno?",
+    "categoria_id": 0,
+    "doc_id_esperado": "ADM-05",
+    "en_dominio": true
+  },
+  {
+    "consulta": "¿Qué sucede si un postulante entra al examen con audífonos o teléfono móvil?",
+    "categoria_id": 0,
+    "doc_id_esperado": "ADM-06",
+    "en_dominio": true
+  },
+  {
+    "consulta": "¿Cómo se logra el ingreso directo estudiando en el centro preuniversitario de la UNA?",
+    "categoria_id": 1,
+    "doc_id_esperado": "CEP-01",
+    "en_dominio": true
+  },
+  {
+    "consulta": "¿Puedo prepararme en el CEPRE-UNA desde Juliaca o por internet?",
+    "categoria_id": 1,
+    "doc_id_esperado": "CEP-02",
+    "en_dominio": true
+  },
+  {
+    "consulta": "¿Cuánto dura Ingeniería de Sistemas y qué áreas tecnológicas enseña en la UNA Puno?",
+    "categoria_id": 1,
+    "doc_id_esperado": "CEP-04",
+    "en_dominio": true
+  },
+  {
+    "consulta": "¿Puedo acreditar quechua o inglés en el CIUNA para cumplir el requisito de idioma?",
+    "categoria_id": 1,
+    "doc_id_esperado": "CEP-06",
+    "en_dominio": true
+  },
+  {
+    "consulta": "Me pasé de la fecha regular del SIGA, ¿todavía puedo hacer matrícula extemporánea?",
+    "categoria_id": 2,
+    "doc_id_esperado": "MAT-01",
+    "en_dominio": true
+  },
+  {
+    "consulta": "Si ya reprobé una materia dos veces y la vuelvo a jalar una tercera vez, ¿qué me pasa?",
+    "categoria_id": 2,
+    "doc_id_esperado": "MAT-02",
+    "en_dominio": true
+  },
+  {
+    "consulta": "¿Con cuántas faltas me inhabilitan y cuál es la nota mínima para aprobar?",
+    "categoria_id": 2,
+    "doc_id_esperado": "MAT-03",
+    "en_dominio": true
+  },
+  {
+    "consulta": "Por motivos de salud no estudiaré este ciclo, ¿cómo tramito mi reserva de matrícula?",
+    "categoria_id": 2,
+    "doc_id_esperado": "MAT-04",
+    "en_dominio": true
+  },
+  {
+    "consulta": "Estoy en octavo ciclo de Sistemas y necesito la carta de presentación para mis prácticas",
+    "categoria_id": 3,
+    "doc_id_esperado": "TRA-01",
+    "en_dominio": true
+  },
+  {
+    "consulta": "Ya acabé todos mis créditos, ¿qué requisitos debo juntar para tramitar el grado de bachiller?",
+    "categoria_id": 3,
+    "doc_id_esperado": "TRA-02",
+    "en_dominio": true
+  },
+  {
+    "consulta": "¿Además de la tesis existe otra modalidad para sacar mi título profesional?",
+    "categoria_id": 3,
+    "doc_id_esperado": "TRA-03",
+    "en_dominio": true
+  },
+  {
+    "consulta": "Necesito mi récord académico y una constancia de tercio superior, ¿cómo la solicito?",
+    "categoria_id": 3,
+    "doc_id_esperado": "TRA-04",
+    "en_dominio": true
+  },
+  {
+    "consulta": "¿Cómo postulo al comedor universitario y qué pide la asistente social?",
+    "categoria_id": 4,
+    "doc_id_esperado": "BIE-01",
+    "en_dominio": true
+  },
+  {
+    "consulta": "Vengo de provincia y necesito vivienda estudiantil, ¿cómo aplico a la residencia?",
+    "categoria_id": 4,
+    "doc_id_esperado": "BIE-02",
+    "en_dominio": true
+  },
+  {
+    "consulta": "¿Hay psicólogo o dentista gratuito para alumnos dentro de la universidad?",
+    "categoria_id": 4,
+    "doc_id_esperado": "BIE-03",
+    "en_dominio": true
+  },
+  {
+    "consulta": "¿Dónde se gestiona el carné universitario de SUNEDU para pagar medio pasaje?",
+    "categoria_id": 4,
+    "doc_id_esperado": "BIE-05",
+    "en_dominio": true
+  },
+  {
+    "consulta": "¿Cómo se asignan las horas lectivas y no lectivas de un profesor a tiempo completo?",
+    "categoria_id": 5,
+    "doc_id_esperado": "DOC-01",
+    "en_dominio": true
+  },
+  {
+    "consulta": "¿Qué elementos obligatorios debe tener el sílabo por competencias antes de empezar clases?",
+    "categoria_id": 5,
+    "doc_id_esperado": "DOC-02",
+    "en_dominio": true
+  },
+  {
+    "consulta": "Me equivoqué al digitar una nota y el acta ya cerró, ¿cómo pido rectificación?",
+    "categoria_id": 5,
+    "doc_id_esperado": "DOC-03",
+    "en_dominio": true
+  },
+  {
+    "consulta": "Soy docente ordinario y deseo pedir licencia para asistir a un congreso internacional",
+    "categoria_id": 5,
+    "doc_id_esperado": "DOC-05",
+    "en_dominio": true
+  },
+  {
+    "consulta": "¿Cómo participo en los concursos de proyectos de investigación financiados con canon o FEDU?",
+    "categoria_id": 6,
+    "doc_id_esperado": "INV-01",
+    "en_dominio": true
+  },
+  {
+    "consulta": "¿Cómo debo colocar la afiliación de la UNA Puno en un paper para Scopus y RENACYT?",
+    "categoria_id": 6,
+    "doc_id_esperado": "INV-03",
+    "en_dominio": true
+  },
+  {
+    "consulta": "¿Cómo se verifica la similitud en Turnitin y se sube la tesis al repositorio digital?",
+    "categoria_id": 6,
+    "doc_id_esperado": "INV-04",
+    "en_dominio": true
+  },
+  {
+    "consulta": "Mi estudio recogerá datos personales de personas, ¿debo pasar por el Comité de Ética?",
+    "categoria_id": 6,
+    "doc_id_esperado": "INV-06",
+    "en_dominio": true
+  },
+  {
+    "consulta": "¿Cuál es la receta tradicional para preparar ceviche peruano en casa?",
+    "categoria_id": -1,
+    "doc_id_esperado": null,
+    "en_dominio": false
+  },
+  {
+    "consulta": "¿A qué hora juega el Real Madrid contra el Barcelona por la Champions League?",
+    "categoria_id": -1,
+    "doc_id_esperado": null,
+    "en_dominio": false
+  },
+  {
+    "consulta": "¿Cuánto cuesta un pasaje en bus cama de Puno a Arequipa mañana?",
+    "categoria_id": -1,
+    "doc_id_esperado": null,
+    "en_dominio": false
+  },
+  {
+    "consulta": "¿Cómo cambio la contraseña de mi cuenta de Netflix desde el televisor?",
+    "categoria_id": -1,
+    "doc_id_esperado": null,
+    "en_dominio": false
+  },
+  {
+    "consulta": "¿Qué clima hará en París durante el mes de julio?",
+    "categoria_id": -1,
+    "doc_id_esperado": null,
+    "en_dominio": false
+  },
+  {
+    "consulta": "¿Cuál es el precio del dólar hoy en las casas de cambio de Lima?",
+    "categoria_id": -1,
+    "doc_id_esperado": null,
+    "en_dominio": false
+  },
+  {
+    "consulta": "Recomiéndame una película de ciencia ficción para ver este fin de semana",
+    "categoria_id": -1,
+    "doc_id_esperado": null,
+    "en_dominio": false
+  }
+]
